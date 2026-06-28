@@ -2,7 +2,7 @@ from flask import Flask, request, jsonify, render_template_string
 import sqlite3, os
 
 app = Flask(__name__)
-DB = "contacts.db"
+DB = "/app/data/contacts.db"
 
 def get_db():
     conn = sqlite3.connect(DB)
