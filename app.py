@@ -21,6 +21,8 @@ def init_db():
             )
         """)
 
+init_db()
+
 HTML = """
 <!DOCTYPE html>
 <html>
